@@ -11,9 +11,9 @@ The Honors Program is a multi-quarter commitment. This page tracks the classes a
 
 I plan on taking the following graduate course track because of my affinity and interest in machine learning: STAT 535 and STAT 548/CSE 547.
 
-## STAT 499 Research - Ann Wagner
+## STAT 499 Research - Anne Wagner
 
-Planning to work under Ann Wagner as the faculty supervisor for my STAT 499 research credits during the Honors Program. Specific project scope is being finalized and will be updated here as the work develops.
+Planning to work under Anne Wagner as the faculty supervisor for my STAT 499 research credits during the Honors Program. Specific project scope is being finalized and will be updated here as the work develops.
 
 ## DataFest 2027
 
