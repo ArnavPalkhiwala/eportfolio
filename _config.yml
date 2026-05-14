@@ -1,0 +1,21 @@
+title: "Arnav Palkhiwala — ePortfolio"
+author: "Arnav Palkhiwala"
+description: "ePortfolio for the UW Statistics Honors Program. Projects and research at the intersection of statistics, machine learning, and applied AI systems."
+email: palkhiwala.arnav@gmail.com
+url: ""
+baseurl: ""
+
+# Build settings
+markdown: kramdown
+theme: null
+
+# Exclude from build
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - "*.txt"
+  - vendor/
+
+# Permalink style
+permalink: pretty

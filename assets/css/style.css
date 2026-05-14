@@ -1,0 +1,440 @@
+/* ── Variables ────────────────────────────────── */
+:root {
+  --purple:     #39275B;
+  --purple-mid: #5a3e8a;
+  --purple-lt:  #ede8f4;
+  --black:      #111111;
+  --gray-dark:  #444444;
+  --gray:       #777777;
+  --gray-lt:    #e8e8e8;
+  --bg:         #ffffff;
+  --sidebar-w:  220px;
+  --content-max: 720px;
+  --font: "Spectral", Georgia, "Times New Roman", serif;
+  --font-ui: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* ── Reset ────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { font-size: 17.5px; -webkit-font-smoothing: antialiased; }
+
+body {
+  font-family: var(--font-ui);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--black);
+  background: var(--bg);
+  display: flex;
+  min-height: 100vh;
+}
+
+/* ── Sidebar ──────────────────────────────────── */
+.sidebar {
+  width: var(--sidebar-w);
+  min-height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: #fafafa;
+  border-right: 1px solid var(--gray-lt);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2.5rem 1.25rem 2rem;
+  z-index: 100;
+}
+
+/* Profile photo */
+.sidebar-photo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin-bottom: 1rem;
+  border: 3px solid var(--purple-lt);
+  flex-shrink: 0;
+}
+
+.sidebar-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Sidebar name + title */
+.sidebar-name {
+  font-family: var(--font-ui);
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--black);
+  text-align: center;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  margin-bottom: 0.25rem;
+}
+
+.sidebar-subtitle {
+  font-size: 0.65rem;
+  color: var(--gray);
+  text-align: center;
+  letter-spacing: 0.02em;
+  margin-bottom: 1.75rem;
+  white-space: nowrap;
+}
+
+/* Divider */
+.sidebar-divider {
+  width: 100%;
+  height: 1px;
+  background: var(--gray-lt);
+  margin-bottom: 1.5rem;
+}
+
+/* Nav */
+.sidebar-nav {
+  width: 100%;
+  list-style: none;
+}
+
+.sidebar-nav li {
+  margin-bottom: 0.1rem;
+}
+
+.sidebar-nav a {
+  display: block;
+  font-family: var(--font-ui);
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--gray-dark);
+  text-decoration: none;
+  padding: 0.3rem 0.5rem;
+  border-radius: 4px;
+  letter-spacing: 0.01em;
+  transition: background 0.12s, color 0.12s;
+}
+
+.sidebar-nav a:hover,
+.sidebar-nav a.active {
+  background: var(--purple-lt);
+  color: var(--purple);
+}
+
+/* Sub-nav (projects) */
+.sidebar-subnav {
+  list-style: none;
+  padding-left: 0.75rem;
+  margin-top: 0.1rem;
+  margin-bottom: 0.1rem;
+  border-left: 2px solid var(--gray-lt);
+  margin-left: 0.6rem;
+}
+
+.sidebar-subnav li {
+  margin-bottom: 0.05rem;
+}
+
+.sidebar-subnav a {
+  font-size: 0.7rem;
+  font-weight: 400;
+  color: var(--gray);
+  padding: 0.2rem 0.45rem;
+}
+
+.sidebar-subnav a:hover,
+.sidebar-subnav a.active {
+  background: var(--purple-lt);
+  color: var(--purple);
+}
+
+/* Resume link */
+.sidebar-nav .resume-link a {
+  color: var(--purple);
+  font-weight: 600;
+}
+
+.sidebar-nav .resume-link a:hover {
+  background: var(--purple);
+  color: #fff;
+}
+
+/* ── Main content ─────────────────────────────── */
+.main {
+  margin-left: var(--sidebar-w);
+  flex: 1;
+  padding: 3rem 3.5rem 4rem;
+}
+
+.content {
+  max-width: var(--content-max);
+}
+
+/* ── Typography ───────────────────────────────── */
+h1, h2, h3, h4 {
+  font-family: var(--font-ui);
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--black);
+}
+
+h1 {
+  font-size: 1.875rem;
+  margin-bottom: 0.25rem;
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  font-size: 1.2rem;
+  margin-top: 2.5rem;
+  margin-bottom: 0.75rem;
+  color: var(--purple);
+  border-bottom: 1px solid var(--purple-lt);
+  padding-bottom: 0.35rem;
+}
+
+h3 {
+  font-size: 1rem;
+  margin-top: 1.5rem;
+  margin-bottom: 0.4rem;
+  color: var(--black);
+}
+
+h4 {
+  font-size: 0.9rem;
+  color: var(--gray-dark);
+  margin-bottom: 0.3rem;
+}
+
+p {
+  margin-bottom: 1.4rem;
+  font-size: 0.9375rem;
+  color: var(--gray-dark);
+  line-height: 1.75;
+}
+
+a {
+  color: var(--purple);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+a:hover { color: var(--purple-mid); }
+
+ul, ol {
+  margin-bottom: 1rem;
+  padding-left: 1.4rem;
+}
+
+li {
+  font-size: 0.9375rem;
+  color: var(--gray-dark);
+  margin-bottom: 0.3rem;
+  line-height: 1.6;
+}
+
+strong { color: var(--black); font-weight: 600; }
+
+code {
+  font-family: "SF Mono", "Fira Code", monospace;
+  font-size: 0.8em;
+  background: #f3f3f3;
+  padding: 0.1em 0.35em;
+  border-radius: 3px;
+}
+
+/* ── About / Hero ─────────────────────────────── */
+.page-header {
+  margin-bottom: 1.5rem;
+}
+
+.page-tagline {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--purple);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 1.75rem;
+  display: block;
+}
+
+/* ── Highlights on About page ─────────────────── */
+.highlights ul {
+  padding-left: 1.2rem;
+}
+
+.highlights li {
+  color: var(--gray-dark);
+}
+
+/* ── Project meta block ───────────────────────── */
+.project-meta {
+  background: #f8f7fb;
+  border-left: 3px solid var(--purple);
+  padding: 0.9rem 1.1rem;
+  margin-bottom: 2rem;
+  border-radius: 0 4px 4px 0;
+}
+
+.project-meta p {
+  margin-bottom: 0.2rem;
+  font-size: 0.85rem;
+  color: var(--gray-dark);
+}
+
+.project-meta p:last-child { margin-bottom: 0; }
+
+.project-meta strong {
+  color: var(--black);
+  font-weight: 600;
+}
+
+/* ── Project list on /projects/ ──────────────── */
+.project-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.project-list li {
+  border-bottom: 1px solid var(--gray-lt);
+  padding: 1.1rem 0;
+}
+
+.project-list li:first-child { border-top: 1px solid var(--gray-lt); }
+
+.project-list a {
+  font-weight: 600;
+  font-size: 0.9375rem;
+  text-decoration: none;
+}
+
+.project-list a:hover { text-decoration: underline; }
+
+.project-list .proj-badge {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  background: var(--purple-lt);
+  color: var(--purple);
+  padding: 0.15rem 0.45rem;
+  border-radius: 3px;
+  margin-left: 0.5rem;
+  vertical-align: middle;
+  position: relative;
+  top: -1px;
+}
+
+.project-list .proj-desc {
+  font-size: 0.85rem;
+  color: var(--gray);
+  margin-top: 0.25rem;
+}
+
+/* ── Section divider ──────────────────────────── */
+.section-divider {
+  border: none;
+  border-top: 1px solid var(--gray-lt);
+  margin: 2rem 0;
+}
+
+/* ── Other Work page ──────────────────────────── */
+.work-entry {
+  padding-bottom: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--gray-lt);
+}
+
+.work-entry:last-child {
+  border-bottom: none;
+}
+
+.work-title {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--black);
+  margin-bottom: 0.2rem;
+}
+
+.work-meta {
+  font-size: 0.8rem;
+  color: var(--gray);
+  margin-bottom: 0.5rem;
+}
+
+/* ── Responsive ───────────────────────────────── */
+@media (max-width: 768px) {
+  body { flex-direction: column; }
+
+  .sidebar {
+    position: static;
+    width: 100%;
+    min-height: auto;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 1rem 1.25rem;
+    border-right: none;
+    border-bottom: 1px solid var(--gray-lt);
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .sidebar-photo { width: 52px; height: 52px; margin-bottom: 0; }
+  .sidebar-subtitle { display: none; }
+  .sidebar-divider { display: none; }
+
+  .sidebar-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+  }
+
+  .sidebar-subnav { display: none; }
+
+  .main {
+    margin-left: 0;
+    padding: 2rem 1.25rem 3rem;
+  }
+}
+
+/* ── About page ───────────────────────────────── */
+.page-about .main {
+  display: flex;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.page-about .content {
+  max-width: var(--content-max);
+}
+
+.page-about .page-header {
+  margin-bottom: 2.5rem;
+}
+
+.page-about h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.4rem;
+}
+
+.page-about .page-tagline {
+  font-size: 0.85rem;
+  margin-bottom: 0;
+}
+
+.page-about p {
+  font-size: 0.9375rem;
+  line-height: 1.75;
+  margin-bottom: 1.75rem;
+}
+
+.page-about ul {
+  margin: 0 0 1.75rem;
+}
+
+.page-about li {
+  font-size: 0.9375rem;
+  line-height: 1.75;
+  margin-bottom: 0.5rem;
+}

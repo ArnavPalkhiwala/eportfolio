@@ -1,0 +1,14 @@
+# Jekyll
+_site/
+.jekyll-cache/
+.jekyll-metadata
+vendor/
+
+# Claude / Cursor
+claude_instructions.txt
+.claude/
+.cursor/
+
+# OS
+.DS_Store
+Thumbs.db
