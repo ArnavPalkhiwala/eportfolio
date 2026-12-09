@@ -16,6 +16,7 @@ This ePortfolio is part of the UW Statistics Honors Program, written for an indu
 - **Statistical analysis of LLM behavior** - STAT 496 Capstone
 - **Information retrieval research** - iAgentBench (ACM SIGIR 2026)
 - **Applied ML systems** - FastBreak
+- **Statistics/AI Research** - Work with Professor Anne Wagner in STAT 499
 
 ## Honors Course Requirements
 
