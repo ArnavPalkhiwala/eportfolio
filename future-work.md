@@ -14,7 +14,3 @@ I plan on taking the following graduate course track because of my affinity and 
 ## STAT 499 Research - Anne Wagner
 
 Planning to work under Anne Wagner as the faculty supervisor for my STAT 499 research credits during the Honors Program. Specific project scope is being finalized and will be updated here as the work develops.
-
-## DataFest 2027
-
-Entering DataFest 2027 with a team. This is a UW-hosted data analysis competition I've wanted to do since freshman year, and the resulting project will be added to the featured portfolio.

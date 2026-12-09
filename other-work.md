@@ -10,9 +10,15 @@ Work and projects beyond the featured portfolio, organized by category.
 ## Industry Experience
 
 <div class="work-entry">
-  <div class="work-title">AWS CloudFront - Software Development Engineer Intern</div>
-  <div class="work-meta">Incoming, Summer 2026</div>
-  <p>Joining the AWS CloudFront team for the summer to work on global content delivery infrastructure.</p>
+  <div class="work-title">VersarAI (UW Faculty-Founded Startup) - AI Infrastructure Engineer</div>
+  <div class="work-meta">Sep 2026 – Present</div>
+  <p>Collaborating with UW Professor Chirag Shah to build real-time governance for autonomous enterprise AI agents. Developing FastAPI and MCP backend services to integrate proprietary SIM technology into agentic workflows. Engineering runtime policy enforcement, rule arbitration, and audit logging to govern agent actions before execution.</p>
+</div>
+
+<div class="work-entry">
+  <div class="work-title">AWS CloudFront Routing - Software Development Engineer Intern</div>
+  <div class="work-meta">Jun 2026 – Sep 2026</div>
+  <p>Allocated capacity across global CloudFront points of presence for 100+ major live events, sustaining viewer round-trip times under 50 ms. Engineered a distributed Kinesis pipeline processing 500K+ requests per second and over 1 TB of global request data per event in real time. Automated post-event reports with Lambda and Athena to inform capacity planning and customer follow-ups, saving 2+ hours of manual analysis per event.</p>
 </div>
 
 <div class="work-entry">
