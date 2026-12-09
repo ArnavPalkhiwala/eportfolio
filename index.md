@@ -17,4 +17,9 @@ This ePortfolio is part of the UW Statistics Honors Program, written for an indu
 - **Information retrieval research** - iAgentBench (ACM SIGIR 2026)
 - **Applied ML systems** - FastBreak
 
-My main interest is in the statistical foundations of modern AI - when these models actually work, why they fail, and how to build reliable systems around them. Outside of class, I help run the UW Lavin Entrepreneurship Program as Director of Outreach. When I'm not working with data, I'm into sports, restaurants, and guitar.
+## Honors Course Requirements
+
+- **STAT 535** — In progress, Autumn 2026
+- **STAT 538** — Planned, Winter 2027
+
+My main interest is in the statistical foundations of modern AI and language models. I am curious about when these models actually work, why they fail, and how to build reliable systems around them. Outside of class, I'm into sports, restaurants, and guitar.
